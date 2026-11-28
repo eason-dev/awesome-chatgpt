@@ -98,6 +98,7 @@
 - [Awesome ChatGPT Prompts](https://github.com/f/awesome-chatgpt-prompts): ChatGPT prompts that works well.
 - [awesome-chatgpt](https://github.com/saharmor/awesome-chatgpt): Posts & thoughts about prompting ChatGPT for different usages
 - [Useful ChatGPT Prompts](https://www.explainthis.io/en/chatgpt): A comprehensive list of useful ChatGPT prompts to help you get the most out of ChatGPT.
+- [cn-personas](https://github.com/meiqiu912/cn-personas): Six ready-to-copy Chinese role-play persona prompt packs (demanding client, blunt accountant, small-town relative, pressure interviewer, street vendor, sharp-tongued critic); paste into any AI to practice difficult conversations. MIT licensed.
 
 ## Development Tools (API, SDK)
 
