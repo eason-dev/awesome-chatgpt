@@ -91,6 +91,7 @@
 - [chatgpt-action](https://github.com/kxxt/chatgpt-action): Github Action to let ChatGPT review PRs for you.
 - [StackExplain](https://github.com/shobrook/stackexplain): CLI tool to explain your error message with ChatGPT.
 - [ChatMind](https://www.chatmind.tech/): Generating and Modifying Mind Maps through AI Dialogue.
+- [PTALK](https://en.ptalkai.com/): Custom AI voice hardware OEM/ODM solutions and multilingual consumer smart devices across nine languages, including interactive voice companions and the Yibobo 4G AI Pocket Translator.
 
 ## Prompts
 
