@@ -76,6 +76,7 @@
 ### Reverse Proxy
 
 - [gpt.chatapi.art](https://gpt.chatapi.art/): ChatGPT reverse proxy site, intended for people with restricted access to areas by OpenAI.
+- - [Jarbird](https://jarbird.com): OpenRouter-compatible API for Claude and GPT models that routes across independent inference providers at lower token cost (free starter credits, pay-as-you-go capped at OpenRouter list price).
 
 ## Extend ChatGPT Feature
 
